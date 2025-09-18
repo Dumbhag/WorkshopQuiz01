@@ -8,13 +8,12 @@
         .container {
             display: grid;
             justify-content: center;
-            grid-template-columns: 1fr 1fr 1fr 1fr;
-            grid-template-rows: 50px 220px 250px 150px;
+            grid-template-columns: 200px 200px 200px 200px;
+            grid-template-rows: 200px 200px 200px ;
             grid-template-areas: 
-            "item-1 item-1 item-1 item-1"
-            "item-2 item-3 item-3 item-3"
-            "item-2 item-4 item-5 item-6"
-            "item-2 item-7 item-7 item-7";
+            "item-1 item-2 item-2 item-3"
+            "item-1 item-4 item-5 item-8"
+            "item-1 item-6 item-7 item-8";
             gap: 10px;
         }
         #item-1 {
@@ -38,6 +37,10 @@
         #item-7 {
             grid-area: item-7;
         }
+        #item-8 {
+            grid-area: item-8;
+        }
+
     </style>
   </head>
   <body>
@@ -49,6 +52,7 @@
       <div class="iot" id="item-5" style="background-color: darkorchid"></div>
       <div class="iot" id="item-6" style="background-color: seagreen"></div>
       <div class="iot" id="item-7" style="background-color: violet"></div>
+      <div class="iot" id="item-8" style="background-color: antiquewhite"></div>
     </div>
   </body>
 </html>
